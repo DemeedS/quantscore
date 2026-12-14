@@ -1,0 +1,41 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.key
+secrets/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data caches / generated output
+data/cache/
+data/signals.csv
+data/backtest_*.csv
+*.parquet
+
+# Keep golden-master fixtures even though data is usually ignored
+!tests/data/
+!tests/data/*.csv
+
+# Claude Code machine-local settings (shared settings.json IS committed)
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Forward-test runtime files (logs themselves ARE committed)
+data/forward/cron.log
+data/forward/state.json

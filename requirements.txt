@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+pytest>=8.0
+alpaca-py>=0.40
+ccxt>=4.5
+python-dotenv>=1.0
+pyarrow>=20
+requests>=2.31
